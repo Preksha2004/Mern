@@ -1,0 +1,126 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    width: 100%;
+    background-color: blue;
+    color: white;
+    padding: 15px 30px; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 60px;
+    z-index: 9999;
+  }
+  
+  .navbar-links {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    gap: 30px; 
+  }
+  
+  .navbar-links li {
+    margin: 0;
+  }
+  
+  .navbar-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+  }
+  
+
+.navbar-logo {
+    color: azure;
+    font-weight: bold; 
+    font-size: 1.5em;
+    cursor: pointer;
+}
+
+
+.navbar-links a:hover {
+    color: violet;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-icon {
+    display: none;
+    font-size: 2rem;
+    color: black;
+    background: none;
+    cursor: pointer;
+    width: 25px;
+    height: 3px;
+    margin: 2px 0;
+    background-color: wheat;
+}  
+
+@media(max-width: 768px) {
+    .navbar-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        background-color: #333;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+    }
+    .navbar-links.active {
+        display: flex;
+    }
+    .menu-icon {
+        display: block;
+    }
+}
+
+.drop-down {
+    position: relative;
+    cursor: pointer;
+    color: white;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    font-size: 1.1rem;
+}
+
+.drop-down > li {
+    color: white;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #007bff; 
+    min-width: 150px; 
+    border-radius: 10px; 
+    z-index: 1;
+    padding: 8px 0;
+}
+
+.dropdown-content a {
+    color: white;
+    padding: 12px 16px; 
+    text-decoration: none;
+    display: block;
+    transition: background-color 0.3s ease;
+    font-size: 1.1rem;
+    font-weight: normal;
+}
+
+.dropdown-content a:hover {
+    background-color:white; 
+}
+
+.drop-down:hover .dropdown-content {
+    display: block;
+}

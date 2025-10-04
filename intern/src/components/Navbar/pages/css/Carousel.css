@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.carousel-heading {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: #04396b;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.carousel-container {
+    width: 100vw;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    padding-top: 0px; 
+    margin-bottom: -30px;
+    position: relative;
+    z-index: 1;
+    margin-top: 60px;
+}
+
+.carousel {
+    display: flex;
+    width: 400%;
+    height: 100%;
+    animation: slide 20s linear infinite;
+}
+
+.carousel-item {
+    width: 100vw;
+    text-align: center;
+}
+
+.carousel img {
+    width: 30vw; 
+    height: 60vh; 
+    object-fit: cover;
+    display: block;
+    margin: auto;
+}
+
+.carousel p {
+    font-size: 1.5rem;
+    color: black;
+    font-weight: bold;
+    margin-top: 10px;
+    text-align: center;
+}
+    
+@keyframes slide {
+    0% { transform: translateX(0); } 
+    25% { transform: translateX(-100vw); } 
+    50% { transform: translateX(-200vw); } 
+    75% { transform: translateX(-300vw); } 
+    100% { transform: translateX(0); }
+}
+
+
+
+
